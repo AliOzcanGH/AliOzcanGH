@@ -1,3 +1,9 @@
+<p align="center">
+  Junior Software Developer with experience in ERP and sustainability-focused SaaS platforms.
+  <br/>
+  I mainly work with Java, Spring Boot, React, JavaScript and backend-oriented web applications.
+</p>
+
 <h3 align="center">Languages and Tools</h3>
 
 <p align="center">
